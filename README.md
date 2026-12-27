@@ -4,7 +4,7 @@
 <div align="center">
 
 <!-- FUTURISTIC SPACE PORTFOLIO BANNER -->
-<img width="100%" src="./assets/renuga-banner.png" alt="Renuga V - Space-themed developer portfolio banner"/>
+<img width="100%" src="./renuga_github_banner.png" alt="Renuga V - Space-themed developer portfolio banner"/>
 
 <br/>
 
