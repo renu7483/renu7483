@@ -1,172 +1,188 @@
 
 <!-- ===================================================== -->
-<!--                 RENUGA V - PROFILE                    -->
+<!--                 RENUGA V | GITHUB                     -->
 <!-- ===================================================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,50:4169E1,100:00BFFF&height=200&section=header&text=RENUGA%20V&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Problem%20Solver%20%7C%20Researcher&descAlignY=60&descSize=18" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=900&color=7AA2F7&center=true&vCenter=true&width=850&lines=Full+Stack+Developer+%7C+Problem+Solver+%7C+Researcher;Building+AI-Powered+Full-Stack+Products;Exploring+AI+Engineering+%26+Agentic+AI;PEC+HACKS+4.0+%7C+Second+Prize+%7C+%24150+Winner;Learning+DSA+%7C+Strengthening+Problem-Solving;Exploring+Computer+Vision+%26+AI+Research" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101A36,45:173B62,100:315B9A&height=190&section=header&text=RENUGA%20V&fontSize=58&fontColor=EAF6FF&fontAlignY=45&animation=fadeIn" width="100%" />
 
 <br/>
 
-**Turning ideas into intelligent products through code, creativity, and continuous learning.**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2400&pause=850&color=56D6E8&center=true&vCenter=true&width=900&lines=Full+Stack+Developer+%7C+Problem+Solver+%7C+Researcher;Developing+AI-Powered+Full-Stack+Products;Exploring+AI+Engineering+%26+Agentic+AI;PEC+HACKS+4.0+%7C+Second+Prize+%7C+%24150+Winner;Strengthening+DSA+%26+Problem-Solving+Skills;Exploring+Computer+Vision+%26+AI+Research" alt="Renuga's introduction" />
 
 <br/>
 
+**Engineering practical solutions with software, intelligent systems, and a research-driven mindset.**
+
+<br/>
+
+<a href="https://github.com/renu7483">
+<img src="https://img.shields.io/badge/GitHub-Profile-17233D?style=flat-square&logo=github&logoColor=white" />
+</a>
 <a href="https://www.linkedin.com/in/renugav6">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
 </a>
-<a href="mailto:bingya7896@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<a href="mailto:vinvia7483@gmail.com">
+<img src="https://img.shields.io/badge/Email-Get%20in%20Touch-D95757?style=flat-square&logo=gmail&logoColor=white" />
 </a>
-<a href="mailto:bingya7896@gmail.com?subject=Hello%20Renuga">
-  <img src="https://img.shields.io/badge/Let's%20Talk-Get%20in%20Touch-8A2BE2?style=for-the-badge&logo=minutemailer&logoColor=white" />
+<a href="https://leetcode.com/u/Renugav/">
+<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black" />
 </a>
-<img src="https://komarev.com/ghpvc/?username=renu7483&style=for-the-badge&color=blueviolet" alt="Profile Views" />
+
+<img src="https://komarev.com/ghpvc/?username=renu7483&style=flat-square&color=315B9A&label=PROFILE+VIEWS" />
 
 </div>
 
 ---
 
-## 🧠 `whoami`
+## 01 / WHO AM I?
 
-```bash
-$ whoami
-> renuga-v
+```python
+class RenugaV:
 
-$ cat profile.txt
+    def __init__(self):
+        self.name = "Renuga V"
+        self.role = [
+            "Full Stack Developer",
+            "Problem Solver",
+            "Researcher"
+        ]
+        self.education = "B.E. Computer Science & Engineering"
+        self.college = "Rajalakshmi Institute of Technology"
+        self.graduation = 2029
+        self.cgpa = 8.45
 
-[ROLE]           Full Stack Developer | AI/ML Enthusiast
-[IDENTITY]       Problem Solver | Researcher
-[EDUCATION]      B.E. Computer Science & Engineering
-[COLLEGE]        Rajalakshmi Institute of Technology, Chennai
-[GRADUATION]     2029
-[CGPA]           8.45 / 10 (First Year)
-[EXPLORING]      AI Engineering | Agentic AI | Computer Vision
-[LEARNING]       DSA | Full Stack Development | AI Systems
-[BUILDING]       AI-powered applications and intelligent solutions
-[INTERESTS]      Research | Hackathons | Entrepreneurship
+        self.interests = [
+            "Artificial Intelligence",
+            "AI Engineering",
+            "Agentic AI",
+            "Computer Vision",
+            "Cybersecurity"
+        ]
 
-$ ./run.sh --mission
+        self.current_focus = [
+            "Building AI-powered products",
+            "Exploring research problems",
+            "Strengthening DSA"
+        ]
 
-"Learn continuously. Build meaningfully. Solve real problems."
+    def ambition(self):
+        return "Build technology that solves meaningful problems."
+
+
+me = RenugaV()
 ```
 
-### My Journey
+## 02 / MY JOURNEY
 
-- 🎓 Pursuing B.E. Computer Science and Engineering at Rajalakshmi Institute of Technology.
-- 💻 Interested in developing full-stack applications and AI-powered products.
-- 🤖 Exploring Generative AI, RAG, Agentic AI, and intelligent application development.
-- 🔬 Exploring research in Computer Vision and Cybersecurity.
-- 🧩 Improving problem-solving skills through Data Structures and Algorithms.
-- 🚀 Enjoy participating in hackathons and transforming ideas into working solutions.
+- 🎓 Pursuing Computer Science and Engineering at Rajalakshmi Institute of Technology, Chennai.
+- 💻 Developing full-stack applications with AI-powered capabilities.
+- 🤖 Exploring Generative AI, RAG, Agentic AI, and voice-based applications.
+- 🔬 Working on research in Computer Vision and Cybersecurity.
+- 🧩 Continuously improving Data Structures, Algorithms, and problem-solving skills.
+- 🚀 Interested in innovation, collaborative development, and entrepreneurship.
 
 ---
 
-## 🏆 Achievements & Experiences
+## 03 / ACHIEVEMENTS & EXPERIENCE
 
-| 🏅 Achievement / Event | Details |
+| Recognition | Details |
 |:---|:---|
 | 🥈 **PEC HACKS 4.0** | Second Prize – Actian VectorAI Challenge |
-| 💰 **Prize Recognition** | $150 prize money |
+| 💰 **Prize Recognition** | $150 Prize Winner |
 | 🚀 **PromptWars × TechSpark** | Participated with RescueLens AI |
-| 🌱 **Avishkaar Hackabit** | Preliminary Round Participant |
-| 💻 **Applex Hackathon** | Hackathon Participant |
-| 👩‍💻 **Women's Hackathon** | Hackathon Participant |
-| 🎓 **NPTEL Certification** | Joy of Computing Using Python – Completed |
-| 🏫 **School Achievement** | Second Place – Computer Science Department |
+| 📜 **NPTEL Certification** | Joy of Computing Using Python – Completed |
+| 🏫 **Academic Achievement** | Second Place – School Computer Science Department |
 | 🏆 **Rockfort Times** | Excellence Award – Class 12 Toppers |
-| 💼 **VDart** | Full Stack Developer Internship – One Month |
+| 💼 **VDart Internship** | Full Stack Developer – One Month |
 
 ---
 
-## ⚙️ Tech Stack & Technologies
+## 04 / TECH STACK & TECHNOLOGIES
 
-### 💻 Programming Languages
+### Programming Languages
 
 <p>
 <img src="https://skillicons.dev/icons?i=c,cpp,python,js,java" />
 </p>
 
-### 🌐 Frontend Development
+### Frontend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,nodejs" />
+<img src="https://skillicons.dev/icons?i=react,nodejs,html,css,tailwind" />
 </p>
 
-### ⚡ Backend Development
+### Backend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=fastapi,flask,django,nodejs" />
+<img src="https://skillicons.dev/icons?i=fastapi,flask,django" />
 </p>
 
-### 🗄️ Databases
+### Databases
 
 <p>
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase" />
 </p>
 
-### 🤖 AI Engineering & Generative AI
+### AI Engineering & Generative AI
 
 <p>
 <img src="https://img.shields.io/badge/Gemini%20API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
 <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Agentic%20AI-8A2BE2?style=for-the-badge" />
-<img src="https://img.shields.io/badge/MCP-008080?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Ollama-111111?style=for-the-badge&logo=ollama&logoColor=white" />
+<img src="https://img.shields.io/badge/RAG-6956A5?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Agentic%20AI-6941C6?style=for-the-badge" />
+<img src="https://img.shields.io/badge/MCP-087E8B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Ollama-202020?style=for-the-badge&logo=ollama&logoColor=white" />
 <img src="https://img.shields.io/badge/Groq%20API-F55036?style=for-the-badge" />
 </p>
 
-### ☁️ Cloud & Deployment
+### Cloud & Deployment
 
 <p>
 <img src="https://skillicons.dev/icons?i=vercel,docker" />
 <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
 </p>
 
-### 🛠️ Development Tools
+### Development Tools
 
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,docker" />
 </p>
 
-### 🎙️ Voice & Generative AI
+### Voice & Generative AI
 
 <p>
 <img src="https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white" />
-<img src="https://img.shields.io/badge/Sarvam%20AI-5B4BDB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Sarvam%20AI-6956A5?style=for-the-badge" />
 </p>
 
-**Currently exploring:** Voice AI, multilingual voice interaction, speech generation, and AI-powered conversational experiences.
+**Exploring:** Voice generation, multilingual speech interaction, conversational AI, and real-time voice experiences.
 
 ---
 
-## 🚀 Featured Projects
+## 05 / FEATURED PROJECTS
 
 <div align="center">
 
 <table>
 <tr>
+
 <td width="50%" valign="top">
 
 <h3 align="center">🎓 VoxCampus AI</h3>
 
-<p align="center">
-<strong>Voice-First Adaptive Learning Platform</strong>
-</p>
+<p align="center"><b>Voice-First Adaptive Learning Platform</b></p>
 
-**🔴 Problem**
+### 🔴 Problem
 
-Traditional learning platforms often provide content and assessments without properly identifying why students make mistakes. Students need more personalized explanations and support.
+Conventional learning platforms often focus on delivering content and evaluating answers, without identifying the actual misconceptions behind students' mistakes.
 
-**🟢 Our Solution**
+### 🟢 Our Solution
 
-VoxCampus AI aims to provide a Tamil-first, voice-enabled adaptive learning experience. It combines teacher-approved learning materials, AI-powered explanations, misconception verification, and personalized remediation.
+VoxCampus AI aims to create a Tamil-first, voice-enabled learning environment that combines personalized teaching, misconception diagnosis, and adaptive practice.
 
-**⚙️ Main Tech Stack**
+### ⚙️ Main Technologies
 
 - React & TypeScript
 - FastAPI
@@ -177,61 +193,50 @@ VoxCampus AI aims to provide a Tamil-first, voice-enabled adaptive learning expe
 - Sarvam AI
 - Voice AI
 
-**✨ Core Focus**
+### ✨ Core Focus
 
-- Voice-based learning in Tamil, English, and Tanglish.
+- Tamil, English, and Tanglish voice interaction.
 - PDF-grounded AI tutoring.
 - Adaptive learning and misconception diagnosis.
-- Practice, remediation, and reassessment.
+- Personalized remediation and reassessment.
 - Student learning progress tracking.
-
-<p align="center">
-<strong>Learn. Understand. Practise. Improve.</strong>
-</p>
 
 </td>
 
 <td width="50%" valign="top">
 
-<h3 align="center">🧠 NeuroLearn</h3>
+<h3 align="center">⚖️ SIH – Legal Metrology Compliance Checker</h3>
 
-<p align="center">
-<strong>AI-Powered Learning Diagnosis Platform</strong>
-</p>
+<p align="center"><b>AI-Powered Packaged Commodity Verification</b></p>
 
-**🔴 Problem**
+### 🔴 Problem
 
-Traditional educational platforms mainly evaluate whether an answer is right or wrong. They often fail to identify the underlying misconception or verify whether a student has actually understood the concept.
+Checking packaged commodity labels for compliance with Legal Metrology regulations is a time-consuming process. Important declarations on product packaging can be missing, incorrect, or difficult to verify manually.
 
-**🟢 Our Solution**
+### 🟢 Our Solution
 
-NeuroLearn uses a rule-based diagnosis engine and Retrieval-Augmented Generation (RAG) to identify learning gaps, generate personalized explanations, recommend targeted practice, and reassess student understanding.
+We developed an AI-assisted compliance checking pipeline that analyses product images, extracts label information using OCR, structures the extracted information, and validates it against predefined regulatory rules.
 
-**⚙️ Main Tech Stack**
+### ⚙️ Main Technologies
 
-- React
-- Python & FastAPI
-- Actian VectorAI
-- RAG
+- Python
+- YOLOv8 / YOLO11
+- OpenCV
+- PaddleOCR
 - Gemini API
 - Rule Engine
-- PyMuPDF
-- WebSockets
 
-**✨ Core Focus**
+### ✨ Core Focus
 
-- PDF-based AI tutoring.
-- Misconception diagnosis.
-- Personalized remediation.
-- Adaptive quizzes and practice.
-- Student progress tracking.
-- Teacher-oriented learning insights.
-
-<p align="center">
-<strong>Diagnose. Personalize. Practise. Verify.</strong>
-</p>
+- Front and back packaging image analysis.
+- Object and label detection.
+- OCR-based text extraction.
+- AI-assisted structured information extraction.
+- Deterministic regulatory validation.
+- Compliance results using 33 predefined rules.
 
 </td>
+
 </tr>
 </table>
 
@@ -239,7 +244,7 @@ NeuroLearn uses a rule-based diagnosis engine and Retrieval-Augmented Generation
 
 ---
 
-## 📊 GitHub Statistics
+## 06 / GITHUB STATISTICS
 
 <div align="center">
 
@@ -257,93 +262,68 @@ NeuroLearn uses a rule-based diagnosis engine and Retrieval-Augmented Generation
 
 <br/><br/>
 
-### 📈 Contribution Graph
+### Contribution Activity
 
-<img src="https://ghchart.rshah.org/7aa2f7/renu7483" width="95%" alt="Renuga's GitHub Contribution Graph" />
+<img src="https://ghchart.rshah.org/56D6E8/renu7483" width="95%" alt="GitHub contribution graph" />
 
 </div>
 
 ---
 
-## 🧩 Beyond Code
+## 07 / BEYOND CODE
 
-### 🚀 Build
+**Curiosity drives my learning. Building turns that learning into experience.**
 
-I enjoy turning ideas into practical applications. I believe the best way to understand technology is to build something meaningful with it.
-
-### 🧠 Learn
-
-I continuously explore new technologies, strengthen my fundamentals, and challenge myself to understand how things work behind the scenes.
-
-### 🔬 Research
-
-I am interested in exploring Computer Vision, Artificial Intelligence, and Cybersecurity through research-oriented projects and experimentation.
-
-### 🌱 Grow
-
-Hackathons, teamwork, internships, and collaborative projects help me improve not only my technical skills but also my ability to think, communicate, and solve problems.
+**Outside development:** Exploring research, collaborating with teams, and discovering new ideas through hackathons.
 
 ---
 
-## 🔥 My Philosophy
+## 08 / MY PHILOSOPHY
 
 <div align="center">
 
-### "Believe Before Possibilities."
-
-**Dream beyond limitations. Build beyond expectations.**
-
-I believe every meaningful product starts with curiosity, every difficult problem creates an opportunity to learn, and every failed attempt brings us closer to a better solution.
+### "Don't just follow technology. Understand it, challenge it, and create with it."
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2200&pause=700&color=7AA2F7&center=true&vCenter=true&width=650&lines=BUILD+%E2%80%A2+LEARN+%E2%80%A2+INNOVATE;THINK+%E2%80%A2+SOLVE+%E2%80%A2+CREATE;EXPLORE+%E2%80%A2+EXPERIMENT+%E2%80%A2+GROW" alt="My Philosophy" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=56D6E8&center=true&vCenter=true&width=700&lines=Think+Deeply.;Build+Fearlessly.;Learn+Relentlessly.;Make+Every+Iteration+Count." alt="My philosophy" />
 
 </div>
 
 ---
 
-## 📬 Let's Connect
+## 09 / LET'S CONNECT
 
 <div align="center">
 
-**Interested in Full Stack Development, Artificial Intelligence, Research, Hackathons, or building innovative products?**
-
-I'd love to connect, collaborate, and learn together!
+**Open to connecting with developers, researchers, innovators, and people who enjoy building meaningful technology.**
 
 <br/>
 
 <a href="https://github.com/renu7483">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-17233D?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/renugav6">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="mailto:bingya7896@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<a href="mailto:vinvia7483@gmail.com">
+<img src="https://img.shields.io/badge/Email-Say%20Hello-D95757?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 <a href="https://leetcode.com/u/Renugav/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+<img src="https://img.shields.io/badge/LeetCode-My%20Coding%20Journey-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
 </a>
 
 <br/><br/>
 
-**📧 Email:** bingya7896@gmail.com
+**Thank you for visiting my profile.**
 
-**💻 GitHub:** [github.com/renu7483](https://github.com/renu7483)
-
-**🔗 LinkedIn:** [linkedin.com/in/renugav6](https://www.linkedin.com/in/renugav6)
-
-**🧩 LeetCode:** [leetcode.com/u/Renugav](https://leetcode.com/u/Renugav/)
+*Every problem is an opportunity to build something better.*
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFFF,50:4169E1,100:6A5ACD&height=120&section=footer" width="100%" />
-
-**Thanks for visiting my profile!**
-
-*Building. Learning. Researching. Repeating.*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:315B9A,55:173B62,100:101A36&height=120&section=footer" width="100%" />
 
 </div>
+
 
 
