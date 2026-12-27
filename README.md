@@ -1,36 +1,38 @@
 
-<!-- ===================================================== -->
-<!--                 RENUGA V | GITHUB                     -->
-<!-- ===================================================== -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101A36,45:173B62,100:315B9A&height=190&section=header&text=RENUGA%20V&fontSize=58&fontColor=EAF6FF&fontAlignY=45&animation=fadeIn" width="100%" />
+<!-- PERSONALIZED GRADIENT HEADER -->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:17152E,35:302B63,70:5B4B8A,100:247BA0&height=155&section=header&text=RENUGA%20V&fontSize=54&fontColor=F4F1FF&fontAlignY=48&animation=fadeIn" width="100%" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2400&pause=850&color=56D6E8&center=true&vCenter=true&width=900&lines=Full+Stack+Developer+%7C+Problem+Solver+%7C+Researcher;Developing+AI-Powered+Full-Stack+Products;Exploring+AI+Engineering+%26+Agentic+AI;PEC+HACKS+4.0+%7C+Second+Prize+%7C+%24150+Winner;Strengthening+DSA+%26+Problem-Solving+Skills;Exploring+Computer+Vision+%26+AI+Research" alt="Renuga's introduction" />
+<!-- ANIMATED INTRODUCTION -->
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2400&pause=850&color=72E0D1&center=true&vCenter=true&width=900&lines=Full+Stack+Developer+%7C+Problem+Solver+%7C+Researcher;Developing+AI-Powered+Full-Stack+Products;Exploring+AI+Engineering+%26+Agentic+AI;PEC+HACKS+4.0+%7C+Second+Prize+%7C+%24150+Winner;Strengthening+DSA+%26+Problem-Solving+Skills;Exploring+Computer+Vision+%26+AI+Research" alt="Renuga's introduction" />
 
 <br/>
 
-**Engineering practical solutions with software, intelligent systems, and a research-driven mindset.**
+**Engineering practical solutions through software development, intelligent systems, and research.**
 
 <br/>
 
 <a href="https://github.com/renu7483">
-<img src="https://img.shields.io/badge/GitHub-Profile-17233D?style=flat-square&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-Profile-302B63?style=flat-square&logo=github&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/renugav6">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:vinvia7483@gmail.com">
-<img src="https://img.shields.io/badge/Email-Get%20in%20Touch-D95757?style=flat-square&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email-Get%20in%20Touch-BA5A78?style=flat-square&logo=gmail&logoColor=white" />
 </a>
 <a href="https://leetcode.com/u/Renugav/">
 <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black" />
 </a>
 
-<img src="https://komarev.com/ghpvc/?username=renu7483&style=flat-square&color=315B9A&label=PROFILE+VIEWS" />
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=renu7483&style=flat-square&color=6956A5&label=PROFILE+VIEWS" />
 
 </div>
 
@@ -38,40 +40,53 @@
 
 ## 01 / WHO AM I?
 
+<div align="center">
+
+<img src="https://img.shields.io/badge/ABOUT%20ME-302B63?style=for-the-badge&labelColor=17152E" />
+
+</div>
+
 ```python
-class RenugaV:
+# A little introduction about me
 
-    def __init__(self):
-        self.name = "Renuga V"
-        self.role = [
-            "Full Stack Developer",
-            "Problem Solver",
-            "Researcher"
-        ]
-        self.education = "B.E. Computer Science & Engineering"
-        self.college = "Rajalakshmi Institute of Technology"
-        self.graduation = 2029
-        self.cgpa = 8.45
+class Developer:
 
-        self.interests = [
-            "Artificial Intelligence",
-            "AI Engineering",
-            "Agentic AI",
-            "Computer Vision",
-            "Cybersecurity"
-        ]
+    name = "Renuga V"
+    designation = "Full Stack Developer | Problem Solver | Researcher"
 
-        self.current_focus = [
-            "Building AI-powered products",
-            "Exploring research problems",
-            "Strengthening DSA"
-        ]
+    education = {
+        "degree": "B.E. Computer Science and Engineering",
+        "college": "Rajalakshmi Institute of Technology, Chennai",
+        "graduation": 2029,
+        "first_year_cgpa": "8.45 / 10"
+    }
 
-    def ambition(self):
-        return "Build technology that solves meaningful problems."
+    interests = [
+        "Artificial Intelligence",
+        "AI Engineering",
+        "Agentic AI",
+        "Computer Vision",
+        "Cybersecurity"
+    ]
+
+    currently_exploring = [
+        "Generative AI",
+        "RAG & Intelligent Agents",
+        "Voice AI",
+        "Research & Innovation"
+    ]
+
+    currently_building = [
+        "AI-powered full-stack applications",
+        "Intelligent learning systems",
+        "Real-world problem-solving solutions"
+    ]
+
+    def my_goal(self):
+        return "Turn complex ideas into useful technology."
 
 
-me = RenugaV()
+developer = Developer()
 ```
 
 ## 02 / MY JOURNEY
@@ -101,31 +116,31 @@ me = RenugaV()
 
 ## 04 / TECH STACK & TECHNOLOGIES
 
-### Programming Languages
+### 💻 Programming Languages
 
 <p>
 <img src="https://skillicons.dev/icons?i=c,cpp,python,js,java" />
 </p>
 
-### Frontend Development
+### 🌐 Frontend Development
 
 <p>
 <img src="https://skillicons.dev/icons?i=react,nodejs,html,css,tailwind" />
 </p>
 
-### Backend Development
+### ⚡ Backend Development
 
 <p>
 <img src="https://skillicons.dev/icons?i=fastapi,flask,django" />
 </p>
 
-### Databases
+### 🗄️ Databases
 
 <p>
 <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase" />
 </p>
 
-### AI Engineering & Generative AI
+### 🤖 AI Engineering & Generative AI
 
 <p>
 <img src="https://img.shields.io/badge/Gemini%20API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" />
@@ -137,20 +152,20 @@ me = RenugaV()
 <img src="https://img.shields.io/badge/Groq%20API-F55036?style=for-the-badge" />
 </p>
 
-### Cloud & Deployment
+### ☁️ Cloud & Deployment
 
 <p>
 <img src="https://skillicons.dev/icons?i=vercel,docker" />
 <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
 </p>
 
-### Development Tools
+### 🛠️ Development Tools
 
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,docker" />
 </p>
 
-### Voice & Generative AI
+### 🎙️ Voice & Generative AI
 
 <p>
 <img src="https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white" />
@@ -264,7 +279,7 @@ We developed an AI-assisted compliance checking pipeline that analyses product i
 
 ### Contribution Activity
 
-<img src="https://ghchart.rshah.org/56D6E8/renu7483" width="95%" alt="GitHub contribution graph" />
+<img src="https://ghchart.rshah.org/72E0D1/renu7483" width="95%" alt="GitHub contribution graph" />
 
 </div>
 
@@ -286,7 +301,7 @@ We developed an AI-assisted compliance checking pipeline that analyses product i
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=56D6E8&center=true&vCenter=true&width=700&lines=Think+Deeply.;Build+Fearlessly.;Learn+Relentlessly.;Make+Every+Iteration+Count." alt="My philosophy" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=72E0D1&center=true&vCenter=true&width=700&lines=Think+Deeply.;Build+Fearlessly.;Learn+Relentlessly.;Make+Every+Iteration+Count." alt="My philosophy" />
 
 </div>
 
@@ -301,13 +316,13 @@ We developed an AI-assisted compliance checking pipeline that analyses product i
 <br/>
 
 <a href="https://github.com/renu7483">
-<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-17233D?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-302B63?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/renugav6">
 <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:vinvia7483@gmail.com">
-<img src="https://img.shields.io/badge/Email-Say%20Hello-D95757?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email-Say%20Hello-BA5A78?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 <a href="https://leetcode.com/u/Renugav/">
 <img src="https://img.shields.io/badge/LeetCode-My%20Coding%20Journey-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
@@ -321,9 +336,10 @@ We developed an AI-assisted compliance checking pipeline that analyses product i
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:315B9A,55:173B62,100:101A36&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:247BA0,40:5B4B8A,75:302B63,100:17152E&height=120&section=footer" width="100%" />
 
 </div>
+
 
 
 
