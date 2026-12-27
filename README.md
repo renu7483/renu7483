@@ -3,10 +3,10 @@
 
 <div align="center">
 
-<!-- SPACE-THEMED HEADER -->
+<!-- FUTURISTIC SPACE PORTFOLIO BANNER -->
+<img width="100%" src="./assets/renuga-banner.png" alt="Renuga V - Space-themed developer portfolio banner"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,20:101A3D,45:302060,70:542D83,100:101A3D&height=210&section=header&text=RENUGA%20V&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=✦%20SOFTWARE%20ENGINEER%20%20%7C%20%20FULL%20STACK%20DEVELOPER%20%20%7C%20%20COMPUTER%20VISION%20%20%7C%20%20APPLIED%20AI%20✦&descAlignY=61&descSize=13"/>
-
+<br/>
 
 <!-- SPARKLE DECORATION -->
 <p>
@@ -336,6 +336,7 @@ An automated validation pipeline designed to:
 </p>
 
 </div>
+
 
 
 
