@@ -4,7 +4,9 @@
 <div align="center">
 
 <!-- SPACE-THEMED HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B18,35:17152E,70:302B63,100:17152E&height=210&section=header&text=RENUGA%20V&fontSize=56&fontColor=F4F1FF&fontAlignY=38&desc=✦%20SOFTWARE%20ENGINEER%20%20%7C%20%20FULL%20STACK%20DEVELOPER%20%20%7C%20%20COMPUTER%20VISION%20%20%7C%20%20APPLIED%20AI%20✦&descAlignY=61&descSize=13"/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,20:101A3D,45:302060,70:542D83,100:101A3D&height=210&section=header&text=RENUGA%20V&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=✦%20SOFTWARE%20ENGINEER%20%20%7C%20%20FULL%20STACK%20DEVELOPER%20%20%7C%20%20COMPUTER%20VISION%20%20%7C%20%20APPLIED%20AI%20✦&descAlignY=61&descSize=13"/>
+
 
 <!-- SPARKLE DECORATION -->
 <p>
